@@ -3,7 +3,6 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://khananovandrei123456789.github.io/myTodoReact",
   "scripts": {
     "dev": "vite",
     "server": "json-server db.json5 --watch --port 3001",
